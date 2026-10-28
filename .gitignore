@@ -1,0 +1,8 @@
+.DS_Store
+*.swp
+*.tgz
+
+.helm/
+secrets.yaml
+*.local.yaml
+build/changelog.md

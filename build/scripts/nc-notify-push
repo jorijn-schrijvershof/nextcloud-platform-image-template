@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+
+case "$(uname -m)" in
+  x86_64|amd64)
+    arch=x86_64
+    ;;
+  aarch64|arm64)
+    arch=aarch64
+    ;;
+  *)
+    echo "Unsupported notify_push architecture: $(uname -m)" >&2
+    exit 1
+    ;;
+esac
+
+binary="/var/www/html/custom_apps/notify_push/bin/${arch}/notify_push"
+if [ ! -x "$binary" ]; then
+  echo "notify_push binary not found or not executable: $binary" >&2
+  exit 1
+fi
+
+exec "$binary" "$@"

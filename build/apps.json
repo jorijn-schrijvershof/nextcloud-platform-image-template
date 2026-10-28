@@ -1,0 +1,93 @@
+{
+  "nextcloud_version": "32",
+  "apps": {
+    "drawio": {
+      "version": "4.1.4",
+      "url": "https://github.com/jgraph/drawio-nextcloud/releases/download/v4.1.4/drawio-v4.1.4.tar.gz",
+      "sha256": "21f20d290db2d1742d091a271615cd7960fdc3bd9ae1be27d47303a6d15db261",
+      "signature": {
+        "digest": "sha512",
+        "value": "dpeKzrWSyrRWn3/fUqkSjhcaG7cAH0u9eAbzct9Z+dDeDuZFklqKCpRQyj1g5IJa\ndN8K0C4t3QrAWkhdv1NSe4ZCV7CXbs5iE8errYkPogVp0tGkwpPZkGAIwbb6w3hI\nYv5gZgcFLX0zfAWQDQadg1u1CR4DCiK9ERCY02mvfhQ4Cb3WCxjHUgjeOarPT6ns\nyJsxpAzvIaLva/5JXvCDhFS96gwZcJPwoT2FNukxuVJdd5HwZQZEvyM7ejBihD/e\n32+hXBH2Y8PiayLQ9QORYcXs4ms6L8VUOmGGaivz91ssyliE+DD3MGJNI7hzRM3w\nzGG9s4aORq1UpQCHCibG8wGP9m2Gmkc0wCMWklXM8C8q49Mh1aZ+QLaAW/Z6lF0D\nD5XIMGE79UNGjigZN+ocxjTcooSiLN03UNGDmkPu6GoBSThE9S+6n2Q7FEOhGY3o\nXHQoL7RV/20Zfd9z9ykD2zqO9cQ7t+Q0A4YRwMBQ6oDxiip/siDLhbuPDfRMZTbh\nm7f7GMzOo+G7WiouaiudIhraK9S9qOsp+itR3ATbLSbK9XjARmOdBb2pkqAPcEV0\nDYww6KG3dYMSG3/uXs6LwASXK6PaWjcwVnGFj8f9FbiZgzNPRzV1neYvwjcRyvEG\n0DprNKexPpnLEnIBeTOe7qUa65+aMbLnxmsPcjT0Fzc=",
+        "certificate": "-----BEGIN CERTIFICATE-----\nMIIEATCCAukCAhHuMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\ndXRob3JpdHkwHhcNMjIxMTA5MDMxOTUxWhcNMzMwMjE0MDMxOTUxWjARMQ8wDQYD\nVQQDDAZkcmF3aW8wggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQCnUott\nC12hunkALyR6lRxHk9z6+j+JhEL+t5CvkddhYuIuekzUn7aXArR0Tvh15OFvbbJM\nFd8qv9hjAhg55W+lXao/K2BD/GFgXlYvC379Q8VR2iA5dg8WPwnMF6CaZTitwtmq\nBHvh4RO5ZEH56oVIjIHI62myhXwkavvh96zqsjnRxyAq7VZs75OSk6xXcfBh3pYa\nsAUb6P6ZjNqpY+7u5+K+TWxRRRLmqOYkRyyNnSRrKbx5SRCpCDqIeK5vfDaQHeQI\n3JcXPDbysmcmQ3cMjazK/kk6HQozjvRETgOW2HcuMNMeNQSQCSIjlnwcBn5KaR16\n741ZGZ7/54aFXuOEEsMIp0oI9/MC8jbb1bu5QRJQNNSZsnBqaM0+5FGGJf9JcdOc\nK8P+Re5fky7oZtjpvPME6SR6pCgmgT31j8rCXbYbf2+zuZrwzkFDSRoxIA3flnpz\n9px/JwkM2+eV4vPV8xe0zBlzQF+YOCfgSiHHMAwSjJKIF/p/n1FCzS84qTDN+kfz\nxkqcRTckI6dDij4qUN1f7Q/W1jlCpj2ewCiBSUNIn8sZrIDlQ+pI3cyVL3QRbJZM\nzRJSsgboRulSj8PJ0IGD/jO0uhaTctuLxT/37B0zionJDgB/dfGCvsuY5T9aNOVK\nnWmklHpVIAukCTLLBgC/YyVAZgmFedZv/dzzQQIDAQABMA0GCSqGSIb3DQEBCwUA\nA4IBAQCKF0dow6ugfkLPBXN0NvqibDexSKdZwBAH1EhdHF2OVjr5bzModYyDCm9/\ntqdRgSbd/r6wLge1ItlS0WpqCPWFpI9TcPMrw3L7VuKUWAUX9Q5N9ojAuMQm+H3u\nNeg2aGBqVgEilOW7BvmVZR+ex2HkTV1+WdIx69FgPyoXWAp0cyNJ1tDSTgUnHq0I\nxdAYXV3OnwDZwjlYeFS6KimhCqlBCkP2fv5J0rLXM5JV8zhUnZlCk3MEXbmXY6ID\nLMjfBcy2hNri04cs/HfSbJr9JRGh+A5F60Y7FlgTA2/zH3E4wUWsC2r62kO1nI85\n6KkvFSjrLRNn2sjM/D6NoqQxWLIs\n-----END CERTIFICATE-----",
+        "certificateFingerprintSha256": "3cc2526b450133dc0c9d0b99b4e85d03087abe74e95c103d0b0cae12b47d1fe0",
+        "subjectCommonName": "drawio",
+        "type": "nextcloud-appstore-archive"
+      }
+    },
+    "files_antivirus": {
+      "version": "6.2.0",
+      "url": "https://github.com/nextcloud-releases/files_antivirus/releases/download/v6.2.0/files_antivirus-v6.2.0.tar.gz",
+      "sha256": "85e8b3f9ae287a74259527a92c0fb3d73346c752672518f97406bd2f112ef993",
+      "signature": {
+        "digest": "sha512",
+        "value": "Qe+lB/V60fyrgE3WWDYSN/R+8h1ch6mjmmOsBqr8FpVS6i/xUAslMbzb/C8eY7FFIfRkqEr8YEqK8FRbkVg/7+fLShKbnj5To3RHQinCsCmx5GLbRb95xPqFDo7XSORz/zvYuTJQdTvzIrr5WZz6jGWiT1ENX/6us+an9DDTIKDK4Hg7hp8SsWZMClbYJkCD62Th8LL1zhPG6O49PAvDpbwcETgwVwMM2m4gCUAVswES1sxbwv/1xVvyoE7kfcL6jOf7CHPeuIHXhMYhp2I1tcQeeG6gGHbg5ibLewO0/5ORNWnvf6LrBVsbetedviH2UJ29q8mLU2rNbz22SNjpMQr01XnlhGOhV3BatUPNgaHkD0oz6+aV8phNyZFvm6agAyxrRnFWiXnJLFXk4+ITOoP8HyhOPO6V2GmcEwwNgcDn3N/k5vzCcWoHw94MLR+P1SZ+WX4NJ1Q9W9QCVe2eoHxSSdmo2R1xIkDpfUdJbIX9LeJcrEvFkizd4P6OBBuCcr8aAzNNX3P9QTmk6t+tH+YyrEF9XRC32IEpQnwn5cawBVBziYJrhVJrH+M6QdBxJcurH58VY9OEGP89HF13viElVq/LcdZJ7aiGihg7RzmZbVl1hdNaJ55/rQpJ6KZwclG9W1ycZ2UNqh+b6MGbzF4A82agNidJDbZhkwleSXk=",
+        "certificate": "-----BEGIN CERTIFICATE-----\r\nMIIECjCCAvICAhCTMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\r\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\r\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\r\ndXRob3JpdHkwHhcNMTgwMzA4MTAxNzIxWhcNMjgwNjEzMTAxNzIxWjAaMRgwFgYD\r\nVQQDDA9maWxlc19hbnRpdmlydXMwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIK\r\nAoICAQChxjebsgwKYS0Zo0oV6YGeomb1CuHhFyHKLm3WJJTzSzIu5iHBFMCvm0Sq\r\ni86fK6tUVfokFObpUvtSFixQXqwNnvP390h5kMAO6xDeJpZRZkca1Lvw1e1NSVdV\r\ngwow46b4R0z1r5XsW2ZsuVxnYHLay+bP0sKIBaGk/Vu/09UvZtb78p/BAqhF9zz/\r\nk+FC5VyEm1KoTFfRBd8FzRrrJvTjmSOuAza6SZwyY9olorDIfeygtFHtgQxVY+ky\r\ndBW2TT4uiEL7CV2ov3GGlsJWfrL4FfLCFe96EnO0OneeXkUUDOkzuJLM/GxriefI\r\nDRz7y1KzsVtZCy2cnChkHFbteju1juy66Uf7D2ZLh8pviEAomzMgmK6JhAmj2qzq\r\nIxXake1jmt9BHnWfEeVIcYKV58BQrAfU9mv3AsEbL0cPGqvQ1drok1p6W3xUxKOE\r\nOOS6jQS2K4AOMvbY52YhaWjWx6FfMj6kxKx12s7FMcdpxsmvZvfZMR4dNIkXvsss\r\nTimJKcmD8YH3LmxxIiEf9Yn8tRwsmncQN48Axy7VS7IjgRoKqw7kFW/ca9GeOyEb\r\ndwsJlQOTQxpqZSceVdGABKkriZbMy7aXtkp60RGn096WOnArMieO2WrJOr5uV1PY\r\nucJsHj7PveYs47Qr8/l55s5S4H2o+OPSc/mj8u+H3Xy0iK+/FQIDAQABMA0GCSqG\r\nSIb3DQEBCwUAA4IBAQCS8r208SeDU+ATjA1ELDvpoVQEvxwUIW7w2SoPyZgvAWX8\r\n6T2Q5ibhgtUUdYRE3tXR7ySCyGy2Oj7ODV4uA0STYSKAZm534IDe/Jezobhq/8ME\r\nVdAVoW+Jg7DtTEWS+XxsotqBIJyVyHtARCtVHmN6yc2uOvsil82ykGWchKMLXH6+\r\nBgpEssVPuwcOVz3PNetQ0p4CtkDGcQ7HHKN6H3AXe4F8kSdxSgSv27AY9j7jMpoR\r\n9wFmOcwQaRWIQLinS8Cf92EkFHH9xV2MQIJz9+QQGEeqXxwl+eX7rXh5Gg6Ofrae\r\nwHAz2OmR+rA1t2kANKZ0gloslqwiT3YnE9s7SsO3\r\n-----END CERTIFICATE-----",
+        "certificateFingerprintSha256": "2b4e86447a26423f8bb417e737f1474775cf506c0707d12f49a0ead7fef99445",
+        "subjectCommonName": "files_antivirus",
+        "type": "nextcloud-appstore-archive"
+      }
+    },
+    "groupfolders": {
+      "version": "20.1.14",
+      "url": "https://github.com/nextcloud-releases/groupfolders/releases/download/v20.1.14/groupfolders-v20.1.14.tar.gz",
+      "sha256": "1153885a3b2077fea3df819fac9f181f140fe893bce00771be53e4aa579e0f2c",
+      "signature": {
+        "type": "nextcloud-appstore-archive",
+        "digest": "sha512",
+        "value": "xZFNs6OeqyDnT2/kMnNZdsXQv9BU7RSXjoqwzG4Cfw6A0Ik7SasU2NY5wuZp3HMhdrSYOc1uZoNFsMdD+oNDJuoRVvoyWDWC0v9tU1JjDs91/x2OJqk58FWnZSsF0gVHw6fEK6oZaX+u6RP1Djvnl4JJwGgLSJ1p1SEz1GQHbLXGyMgueFBXiskT+Enzk4y3EKRXGCQCs0zzj8IMVr6+1KySaVDcSArrGw51B7MIHOJMwvzQ+/OXXCfO/rcS72VUTDfm0dt1UNLD6GZZ19/GagWgxjr5MCTDOeD9TM792dgkj+SXPb2w5C+GiUOOoJ6CbAqZAhBbgQvpPUr+7LSxYZFw8Z1wRowB03sU/1TvnNnqhGeYdnvacCQeT4kGuN6sYckbB3BlgRmNoJt+1Hb/hlc1GJnCsA5VDNcXRSsVoPxzU/K5pB8ytXDXviyZs9g3d493WwCOoQPA2IkxCKD/t+zIOQtrR++krJms7GvFRXbmowAPMCKsRvt/Z61rfaO/uEZOOPcKswlH2CdZIfx87a938KnSm7SKgGAdArzf8xhoxw0liLnJNe+NR2KfpYvZWgvQxPGigBOJoDATeQ35ZpR3GCT/H16ECyVmaXaJU215wJ4nRbv1+RCYd00KOYAuURUIfk4CcVCGRagTR8qLOqXnqdiDD9ZRlWeNK6zj3pc=",
+        "certificate": "-----BEGIN CERTIFICATE-----\r\nMIIEBzCCAu8CAhBMMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\r\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\r\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\r\ndXRob3JpdHkwHhcNMTcwNDI2MTc0NDAwWhcNMjcwODAyMTc0NDAwWjAXMRUwEwYD\r\nVQQDEwxncm91cGZvbGRlcnMwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoIC\r\nAQDa7N4NmUyKgT6Ovo5EXdXV7eBFaCRWKvgnwgpmpYCdSdPpprBaoyKka5FWi2Zo\r\nB2QCDQtmRuZ9RpiAblvLGeIYI1hNd1O6632U5wLtZFa2WsueV8lFGiXIy+r7jK8R\r\nc56tmeclKP4RImk4yydec89bB2/MmVYaNkNqueckg239C1Nt0GfmmQaTlANvGVAe\r\ndb0+Y+/YBSHSSE8TDf6n3kFR5RIWspbXv3mwFOaTTxtR+hi01eaPWnGnRz2w1+Wn\r\nXJQVBzLGuQI/GdYZItbZ5PgVuHMcvIc6elJENiUzqli3y6VbA9posefkPAph75ny\r\nqa+B7RppiE+5d4er8es04azEKjlcmGi6zkosQEikeT01zIiiDjsvsW1gFd5KQ+OX\r\nfUsuL2R8ymX6btj5Ee6lAK7qfCgQfKEIjl5oz48+h46ERe/NToZsNS/g5sO5UfG5\r\n+URERPuMteaF6bKMZlHLEVco8RUttocfHGAHuA4PIWgR/XKLdJ/c1VsjsvMak90u\r\nfKR6vkGFizGKHQG+2ZXJQuBAih6lQ7Lbd/v5NWIMiYHZG990EXc6nUmKUcepTl9P\r\n6CfFq4LyX4jEN8KkuLsXk5jMgDf5LjNNvqOXH/dbynUrjUb+mCMLCq6lvp3SD39m\r\nw1LjNZe6TDsZmPN/+XoeG88zvidGszy7dVbO2HDcDssnWwIDAQABMA0GCSqGSIb3\r\nDQEBCwUAA4IBAQBqTrXOxSRaqdcBPUfuwWTPs+OzJjJ77DXhQKP3zMMVAadWN1O4\r\naVQ6Q2m6+1YocW4cI1WUiV5JkIXHZk3CZc7GxMmA6E/STpNfDG+gp1G8ZFkVa7Dr\r\nfYBIvzu1ORvGdLygaiRGDdkc0Rsm49O41T6uKvmuQfBZqosSm4+pMA7MRIyLmi4n\r\nsM5F8ksDKX9dyA3SVufPgb4Qy8Hy85ory4GaPkdDgry3nDK1AU+ZmFyRXo5GfMsG\r\nIGWvIBP52FpCyb/papXhtLzajVgEY4o0Asv/E7UFymnOofTrBmZA/+z3n59/sZUT\r\nKclsORyDjRlH1yV02PDfgk8Hw2RR5fmaoP3h\r\n-----END CERTIFICATE-----",
+        "certificateFingerprintSha256": "0e50574876d6f811cbd40a51d82e1163c95716b2596017c182113e01f2ef2f17",
+        "subjectCommonName": "groupfolders"
+      }
+    },
+    "notify_push": {
+      "version": "1.3.3",
+      "url": "https://github.com/nextcloud-releases/notify_push/releases/download/v1.3.3/notify_push-v1.3.3.tar.gz",
+      "sha256": "80745e82b97556d24e881eb12d41ed1b7b319020efeffce1ae143d07ef62f182",
+      "signature": {
+        "digest": "sha512",
+        "value": "Y/N0WaKEjWnQubKrULXjwFvabWp+Qqx/ofqtxd38UeYYWsLSf8egcrYO1mghSMB98VFMtIIhjfaIaHfbrDMJxy4tgJlX3SOb/w7BBQXyeFdtnsBQg+6X21TtcEC6beHv+LMXPzH5Nupn8MTTcN1Re+7SU/SVB9YuV2xUts3SRd1IpfLdwZk64+GqV+NJifwWVcNI46w7PEDHmldAW/8rq2VnY4dm+1JEaD8ij9DRjvOUZS9DxaCw+UYb8kRC6sHNINo0Nap808ncimZFLEkxW/hGUVBiZT38dWIKXKtpG4Mp1rkf6S6QVcGkUG25QLQhwdf+KHrVIlZ7ntHyaRGdttYQ2769gPPWjfPHy145Iw4MxbDRfW4A1XJCPw4JqT9ja7inJ/r7PcTgC6q/VbZ0e7sCH2exZh+0VvnKRzOGh1sFwYXQrzZyiofWut5WZDqLxR7p46gnxgCe6wCgdYWtCiXCIsJy1Aj8BDT5+lRuFgfr6/tmoXLdYbQ03QNgAmC4aYyLoPcGWNLSl0KR/HfU5/T5BvWAZn9aAilG5vIYvrpLkKmokiW8xsy6T543YJ7YReOfpETJ8YEBptavKhzlmCpXqt+8Xbwj8F5fhHlvmWB1FlAeU/Y+DDQxjgmFh7+Bu370SjgR+bgkQfMFHoNva3wE6zL0CRnbyRODoBh7qLk=",
+        "certificate": "-----BEGIN CERTIFICATE-----\nMIIEBjCCAu4CAhFsMA0GCSqGSIb3DQEBCwUAMHsxCzAJBgNVBAYTAkRFMRswGQYD\nVQQIDBJCYWRlbi1XdWVydHRlbWJlcmcxFzAVBgNVBAoMDk5leHRjbG91ZCBHbWJI\nMTYwNAYDVQQDDC1OZXh0Y2xvdWQgQ29kZSBTaWduaW5nIEludGVybWVkaWF0ZSBB\ndXRob3JpdHkwHhcNMjEwMjE1MTg1OTE1WhcNMzEwNTI0MTg1OTE1WjAWMRQwEgYD\nVQQDDAtub3RpZnlfcHVzaDCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIB\nAMV7kXIwi/iDJMtb0g67ax6zLN1yVL1KBNMtWCFze5+HVIU365Cpy/Lx53oIVahA\nDAcEGGi2W9BTtOndYuuZKS8a81ulOEfv/d+fmNTn+ikhJmLj6q+WMLkGHjJmljgs\ntDAeH9httqZlHbUYTl8JBPm6IBBTohhwb9q3CM77LDCAymwetX5HURYkwslsbnBx\ngeYRVcnt0LHd9pSmjXR5pcy6mpL5OQbD9KBcc1/r4tDqASHTXDGP44VlrkP6QVeF\nnkUYI/c9bt3eCLZ0Sjjcp7klqiYb7KTP4zYInkAf/5RbDnJ7vQxk/UR25pQD4MxT\nXi/IR+sGFeAzuaQHABf4un9QOtkyKKjQjBfg/lXwvbuWCzqWEczqaly6VP+wltPx\nDHEtK5HY1ukDRlJ7O460jSEwpCgmRQVxEGsxSsx04f2Qb4k4POZzx75IQHdB9j6m\npCnum7KNP9C4uyNCBLfmyAokD2wz32/2Cm/0ti+xjHShxyip20Bjm2Zh/SGXd488\n3fSY9DrCJqV9ehpsSjQR6WML/iXhqhPElCherUl3MQhaAFBgiT10QX6BAoeNZY1B\ndJj9s6oSmFJVPmN4keVdE0a8ZVfz6v1eHA3fTwPYtpw71DyZOd9HXbZ0Sv+y0mKg\nafcJPJfXG/iJdD7HUBO6yjm8mUDi013B1EcvNU4oLYQXAgMBAAEwDQYJKoZIhvcN\nAQELBQADggEBAGyp8NnjJpgSepYTr/948msQHc+ppa49qjqdgdo2FCidgZmNzHxR\nuS8cSS1bdi8WRVQtHESkt2b+C7xm/wojMNNfylKa4A6g6RLm0kKIasknL6XqgP8U\nP0iq7o9tN4Yp8mnKhunraD96o8NAWtWIEv5DMER8XnVoRdrfMFoE4AX9vw7il/IP\n5u0/QjGchpqCmVA9AlhSLtEy0Vi0Ta2Onmj1vl71/eolS2f0zLZbsVojH07zjy3D\nF1OfPNoX9+TUOcZFO2RuMMW/fvktWYayW+8blDk4WqEnWRSxTz079+uL4xOyvpb2\nSZBck/l6shHeygRKvEKPFLZRjiv1sDRtnLc=\n-----END CERTIFICATE-----",
+        "certificateFingerprintSha256": "37a90aa183e9d50d44ba88fe265b6c7a18746371ef92fd91d922ac802df7fc46",
+        "subjectCommonName": "notify_push",
+        "type": "nextcloud-appstore-archive"
+      }
+    },
+    "previewgenerator": {
+      "version": "5.13.0",
+      "url": "https://github.com/nextcloud-releases/previewgenerator/releases/download/v5.13.0/previewgenerator-v5.13.0.tar.gz",
+      "sha256": "8b667f90e122d5edd2a0d8f9cecdc2c831de453006629b82cc7e73c9b0d0dfc0",
+      "signature": {
+        "type": "nextcloud-app-code",
+        "hashAlgorithm": "sha512",
+        "signatureHashAlgorithm": "sha1",
+        "certificateFingerprintSha256": "c1fa98eda6d539a2face62aeac94aa902d86d02a749578e44bb00f13887ad91a",
+        "subjectCommonName": "previewgenerator"
+      }
+    },
+    "richdocuments": {
+      "version": "9.0.6",
+      "url": "https://github.com/nextcloud-releases/richdocuments/releases/download/v9.0.6/richdocuments-v9.0.6.tar.gz",
+      "sha256": "9ff7098b9785b322084b0cbc93a7cb03337cb6044828209a6a84cf0fa07798a5",
+      "signature": {
+        "type": "nextcloud-app-code",
+        "hashAlgorithm": "sha512",
+        "signatureHashAlgorithm": "sha1",
+        "certificateFingerprintSha256": "14ba0242c97e51d0bd60db4ec8fd6066656cb6a53f30138bfd069a7207e4e27d",
+        "subjectCommonName": "richdocuments"
+      }
+    },
+    "user_oidc": {
+      "version": "8.10.1",
+      "url": "https://github.com/nextcloud-releases/user_oidc/releases/download/v8.10.1/user_oidc-v8.10.1.tar.gz",
+      "sha256": "49ced1fe192302f4540b869438b6ccb9ca0d69b717b76ed7075a70aa5cf666fd",
+      "signature": {
+        "type": "nextcloud-app-code",
+        "hashAlgorithm": "sha512",
+        "signatureHashAlgorithm": "sha1",
+        "certificateFingerprintSha256": "2a143dbe4980b218d7ac068b5d183db1010f594f2dd1594e744ca1930554c762",
+        "subjectCommonName": "user_oidc"
+      }
+    }
+  }
+}

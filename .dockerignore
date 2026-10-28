@@ -1,0 +1,11 @@
+.git
+.gitignore
+.gitattributes
+.editorconfig
+.claude
+docs
+charts
+.github
+test
+*.md
+NOTES.txt
