@@ -3,6 +3,8 @@
 Unofficial image template for building compliant Nextcloud runtime images for
 the high-availability Nextcloud Platform Helm chart.
 
+Built and maintained by [Jorijn Schrijvershof](https://jorijn.com).
+
 This project is not affiliated with Nextcloud GmbH. It provides a
 proof-of-concept companion image and a template operators can adapt for their
 own production images.
@@ -19,7 +21,7 @@ encouraged.
 
 The canonical repository is:
 
-- <https://code.jorijn.dev/nextcloud-platform/image-template>
+- <https://github.com/jorijn-schrijvershof/nextcloud-platform-image-template>
 
 ## What This Repo Contains
 
@@ -31,15 +33,15 @@ The canonical repository is:
 The image is designed to satisfy the Helm chart runtime contract. The chart
 repository documents the contract at:
 
-- <https://code.jorijn.dev/nextcloud-platform/helm-chart/src/branch/main/charts/nextcloud/docs/image-contract.md>
+- <https://github.com/jorijn-schrijvershof/nextcloud-platform-helm-chart/blob/main/charts/nextcloud/docs/image-contract.md>
 
 The chart's primary feature is high availability for Nextcloud. Its upgrade
 orchestration depends on the runtime helpers baked by this image template. The
 HA and upgrade behavior is documented in:
 
-- <https://code.jorijn.dev/nextcloud-platform/helm-chart/src/branch/main/charts/nextcloud/docs/upgrades/architecture.md>
-- <https://code.jorijn.dev/nextcloud-platform/helm-chart/src/branch/main/charts/nextcloud/docs/upgrades/sequencing.md>
-- <https://code.jorijn.dev/nextcloud-platform/helm-chart/src/branch/main/charts/nextcloud/docs/upgrades/runbook.md>
+- <https://github.com/jorijn-schrijvershof/nextcloud-platform-helm-chart/blob/main/charts/nextcloud/docs/upgrades/architecture.md>
+- <https://github.com/jorijn-schrijvershof/nextcloud-platform-helm-chart/blob/main/charts/nextcloud/docs/upgrades/sequencing.md>
+- <https://github.com/jorijn-schrijvershof/nextcloud-platform-helm-chart/blob/main/charts/nextcloud/docs/upgrades/runbook.md>
 
 ## Why This Image Template
 

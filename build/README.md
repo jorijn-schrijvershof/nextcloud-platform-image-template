@@ -6,7 +6,7 @@ Docker image with third-party apps baked in.
 The image produced by this directory is the proof-of-concept companion image
 for the Helm chart. It must satisfy the chart runtime image contract in
 the canonical chart repository:
-<https://code.jorijn.dev/nextcloud-platform/helm-chart/src/branch/main/charts/nextcloud/docs/image-contract.md>.
+<https://github.com/jorijn-schrijvershof/nextcloud-platform-helm-chart/blob/main/charts/nextcloud/docs/image-contract.md>.
 
 ## Prerequisites
 
